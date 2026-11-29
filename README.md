@@ -17,42 +17,38 @@
 
 ### About Me
 
-I am a 300-level Mechatronics Engineering undergraduate at the **Federal University of Technology, Minna** (4.96 / 5.00 CGPA) and Community Manager for **PyTorch Nigeria**.
+I'm a 300-level Mechatronics Engineering student at the Federal University of Technology, Minna (4.96 / 5.00 CGPA) and Community Manager for PyTorch Nigeria.
 
-My work focuses on practical machine learning and reliable backend services:
-- **Scientific ML & Bioacoustics**: Building lightweight PyTorch classifiers for acoustic vector surveillance and multi-fidelity Gaussian process surrogates for physical simulations.
-- **Backend Architecture**: Designing asynchronous APIs with FastAPI, structured PostgreSQL relational schemas, and Redis caching.
-- **Workflow Automation & ETL**: Constructing structured document extraction pipelines using n8n, vision-language models, and GitHub Actions.
-- **Teaching & Community**: Running local physical builds and foundational computing cohorts at FUTMinna through **BuildHub**.
+Most of my time goes into two things: scientific machine learning and backend systems. On the ML side, I work on bioacoustic classifiers and multi-fidelity surrogates for physical simulations. On the engineering side, I build async FastAPI services, Postgres schemas, and automated data pipelines from scanned PDFs and messy tables. I also run local hardware and PyTorch cohorts at FUTMinna through BuildHub.
 
 ---
 
 ### Research & Applied Machine Learning
 
-| Project | Description | Stack | Repository |
+| Project | What it does | Stack | Repository |
 | :--- | :--- | :--- | :--- |
-| **[Acoustic Vector Identification](https://github.com/demnzy/acoustic-vector-identification)** | Undergraduate research supervised by Dr. J. A. Bala exploring acoustic identification of mosquito disease vectors from wingbeat spectra. Features a 48-dimensional MFCC/spectral descriptor pipeline and a lightweight PyTorch classifier (`VectorNet`, 15.3k params, ~68 KB checkpoint) achieving 73.89% test accuracy across 6 vector species. | `PyTorch` `librosa` `SciPy` `NumPy` | [`demnzy/acoustic-vector-identification`](https://github.com/demnzy/acoustic-vector-identification) |
-| **[Multi-Fidelity GP Surrogate](https://github.com/demnzy/multitask-pde-surrogate)** | Multi-fidelity Gaussian process surrogate modeling a 2D transient heat equation. Couples coarse (16×16) and fine (64×64) finite-difference PyTorch solvers with an uncertainty-per-cost active learning loop, achieving 0.0076°C error on held-out configurations. | `PyTorch` `GPyTorch` `Active Learning` | [`demnzy/multitask-pde-surrogate`](https://github.com/demnzy/multitask-pde-surrogate) |
+| **[Acoustic Vector Identification](https://github.com/demnzy/acoustic-vector-identification)** | Undergraduate research supervised by Dr. J. A. Bala. Classifies six mosquito disease vector species from wingbeat spectra using a 48-dimensional MFCC/spectral pipeline and a 15.3k-parameter PyTorch model (`VectorNet`, ~68 KB checkpoint, 73.89% test accuracy). | `PyTorch` `librosa` `SciPy` `NumPy` | [`demnzy/acoustic-vector-identification`](https://github.com/demnzy/acoustic-vector-identification) |
+| **[Multi-Fidelity GP Surrogate](https://github.com/demnzy/multitask-pde-surrogate)** | Models a 2D transient heat equation by coupling coarse (16x16) and fine (64x64) finite-difference PyTorch solvers with an uncertainty-per-cost active learning loop. Reaches 0.0076°C error on held-out configs. | `PyTorch` `GPyTorch` `Active Learning` | [`demnzy/multitask-pde-surrogate`](https://github.com/demnzy/multitask-pde-surrogate) |
 
 ---
 
 ### Systems & Engineering Projects
 
-| Platform / Pipeline | Description | Stack | Links |
+| Project | What it does | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Nu Age LMS** | Asynchronous learning management backend and user portal featuring video streaming via Bunny CDN, enrollment tracking, and relational data models. | `FastAPI` `PostgreSQL` `React` `BunnyCDN` | [Frontend](https://github.com/demnzy/nu-age-frontend) · [Backend](https://github.com/demnzy/nu-age-backend) |
-| **KRE8 Creator Studio** | Digital creator platform handling product distribution, asset delivery, and role-based permissions. | `FastAPI` `TypeScript` `PostgreSQL` | [Frontend](https://github.com/demnzy/kre8-frontend) · [Backend](https://github.com/demnzy/kre8-backend) |
-| **Question Bank Automation v1 & v2** | Automated pipelines converting exam PDFs and raw tables into schema-validated LMS-ready question banks (supporting single-choice, multiple-response, drag-and-drop, and scenario items). | `Python` `GitHub Actions` `XML/JSON` | [v1 Pipeline](https://github.com/demnzy/question-bank-automation-bot) · [v2 Engine](https://github.com/demnzy/question-bank-automation-bot-v2) |
-| **BuildHub Cohorts** | Student computing initiative at FUTMinna combining physical hands-on workshops with practical PyTorch and hardware tutorials. | `PyTorch` `Flet` `Python` `IoT` | [YouTube (@buildhubbers)](https://www.youtube.com/@buildhubbers) · [pytorch-x-flet](https://github.com/demnzy/pytorch-x-flet) |
+| **Nu Age LMS** | Offline-first study and LMS app for Nigerian students. Handles Bunny CDN video streaming, enrollment tracking, and relational sync on bad connections. | `FastAPI` `PostgreSQL` `React` `BunnyCDN` | [Frontend](https://github.com/demnzy/nu-age-frontend) · [Backend](https://github.com/demnzy/nu-age-backend) |
+| **KRE8 Creator Studio** | Creator platform and multi-model studio with asset delivery and role-based permissions, self-hosted on my own server. | `FastAPI` `TypeScript` `PostgreSQL` | [Frontend](https://github.com/demnzy/kre8-frontend) · [Backend](https://github.com/demnzy/kre8-backend) |
+| **Question Bank Automation v1 & v2** | Turns scanned exam PDFs and raw tables into schema-validated LMS question banks (single choice, multiple response, drag and drop, scenario items). | `Python` `GitHub Actions` `XML/JSON` | [v1 Pipeline](https://github.com/demnzy/question-bank-automation-bot) · [v2 Engine](https://github.com/demnzy/question-bank-automation-bot-v2) |
+| **BuildHub Cohorts** | Student computing group at FUTMinna where we run physical builds alongside practical PyTorch and hardware sessions. | `PyTorch` `Flet` `Python` `IoT` | [YouTube (@buildhubbers)](https://www.youtube.com/@buildhubbers) · [pytorch-x-flet](https://github.com/demnzy/pytorch-x-flet) |
 
 ---
 
 ### Technical Focus
 
-- **Languages**: Python (AsyncIO, PyTorch, NumPy, SciPy), TypeScript / JavaScript, SQL, C / C++ (Embedded)
-- **Machine Learning & Simulation**: PyTorch, GPyTorch, librosa, Scientific Computing (Finite Differences, Active Learning)
-- **Backend & Data**: FastAPI, PostgreSQL, SQLAlchemy, Redis, Docker, Pydantic, RESTful APIs
-- **Automation & CI/CD**: n8n, GitHub Actions, Automated Testing, Webhooks
+- **Languages:** Python (AsyncIO, PyTorch, NumPy, SciPy), TypeScript / JavaScript, SQL, C / C++
+- **ML & Simulation:** PyTorch, GPyTorch, librosa, Finite Differences, Active Learning
+- **Backend & Data:** FastAPI, PostgreSQL, SQLAlchemy, Redis, Docker, Pydantic
+- **Automation & CI/CD:** n8n, GitHub Actions, Automated Testing, Webhooks
 
 ---
 
